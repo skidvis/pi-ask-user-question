@@ -16,8 +16,9 @@ mutually exclusive options when possible.`,
     // Hint that appears in the system prompt so the model knows when to use it
     promptSnippet:
       'askUserQuestion - pause and ask the user a clarifying question',
-    promptGuidelines:
-      'Use askUserQuestion before taking irreversible actions or when approach is ambiguous.',
+    promptGuidelines: [
+      'Use askUserQuestion before taking irreversible actions or when the approach is ambiguous.',
+    ],
 
     parameters: Type.Object({
       question: Type.String({
